@@ -1,7 +1,7 @@
 # loandesk — Concurrency in Go: the Loan Desk
 
-**Author:** Yerzhanov Amanzhol (SE-2526, Astana IT University)  
-**Module:** `github.com/<username>/loandesk` (Go 1.26)
+**Author:** Yerzhanov Amanzhol (SE-2526)  
+**Module:** `github.com/93rdmogila/loandesk` (Go 1.26)
 
 ## Repository Layout
 
